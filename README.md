@@ -62,10 +62,6 @@ Whim uses Spotify's official API. For that, Spotify requires a "developer app", 
 
 You create your own developer app. It's free, takes 2 minutes, and Whim shows these steps the first time it opens:
 
-<table>
-<tr>
-<td width="55%">
-
 1. Open the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard) and click **Create app**.
 2. Give it any name, for example *Whim*.
 3. Under **Redirect URI**, paste:
@@ -77,13 +73,6 @@ You create your own developer app. It's free, takes 2 minutes, and Whim shows th
 6. Click **Sign in with Spotify** and log in in your browser. "Continue with Google" works too.
 
 Done: the music plays inside Whim.
-
-</td>
-<td>
-<img src="docs/images/onboarding.png" alt="Whim's first-time setup">
-</td>
-</tr>
-</table>
 
 ### 🆓 If you have Spotify Free
 
