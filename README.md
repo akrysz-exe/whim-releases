@@ -1,41 +1,33 @@
 <div align="center">
 
-<img src="docs/images/icon.png" width="112" alt="Whim">
+<img src="docs/images/icon.png" width="128" alt="Whim">
 
 # Whim
 
 **Your desktop, moving to the music.**
 Album art, synced lyrics and a neon glow for Spotify, on Windows.
 
-[![Latest release](https://img.shields.io/github/v/release/akrysz-exe/whim-releases?label=release&color=22c55e&style=flat-square)](https://github.com/akrysz-exe/whim-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/akrysz-exe/whim-releases/total?label=downloads&color=16161a&style=flat-square)](https://github.com/akrysz-exe/whim-releases/releases)
-![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-16161a?style=flat-square)
+[![Latest release](https://img.shields.io/github/v/release/akrysz-exe/whim-releases?label=release&color=c4157f&style=flat-square)](https://github.com/akrysz-exe/whim-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/akrysz-exe/whim-releases/total?label=downloads&color=1f1f1f&style=flat-square)](https://github.com/akrysz-exe/whim-releases/releases)
+![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-1f1f1f?style=flat-square)
 
-### [⬇ Download Whim](https://github.com/akrysz-exe/whim-releases/releases/latest)
-
-<img src="docs/images/hero.jpg" alt="Whim playing: album art, synced lyrics and the record in the corner of the desktop">
+### [⬇️ Download Whim](https://github.com/akrysz-exe/whim-releases/releases/latest)
 
 </div>
 
 ## What it is
 
-Whim turns your desktop into a music screen. While Spotify plays, the album art and lyrics appear over your wallpaper, a neon line traces the edge of the screen in the colours of the song, and a record in the corner gives you the controls.
+Whim turns your desktop into a music screen. While Spotify plays, the album art and lyrics appear over your wallpaper, a neon line traces the edge of the screen, and a control bar sits right under the song, so you never have to open a menu.
 
 - 🎵 **Plays inside the app.** You don't need Spotify open.
-- 🖼️ **Album art and synced lyrics**, word by word, over your wallpaper (works with Wallpaper Engine). After 5 minutes paused, your wallpaper comes back.
-- 🌈 **Neon around the screen edge**, in the album's colours or in rainbow, with waves that react to the sound. Thickness and wave height are adjustable.
-- 💿 **A record in the corner**, always at hand on the desktop:
-  - play and pause, skip, seek and volume;
-  - save to your Liked Songs, shuffle, search;
-  - your playlists and the "Up next" queue, which you can reorder by dragging.
-- ⌨️ **Global shortcuts** that work in any window, even in games.
+- 🖼️ **Album art and synced lyrics**, word by word, over your wallpaper (works with Wallpaper Engine). Pick one of **10 fonts** and **small, medium or large** text. After 5 minutes paused, your wallpaper comes back.
+- 🌈 **A neon you design:** rainbow, the album's colours, or **your own gradient of 1 to 4 colours** with colour wheels, brightness and how much of the border each colour takes. 10 ready-made styles, glow, thickness, and waves that react to the sound. It can show over every app, or **only on the desktop**.
+- 🎛️ **A control bar on the desktop**, under the song and see-through: shuffle, previous, play/pause, next, like, volume, progress, add to a playlist, search, your library and the "Up next" queue (reorder it by dragging).
+- 🪟 **Settings in frosted glass** (Windows 11), with the look of a Mac menu: display picker, keep screen awake, updates.
+- ⌨️ **Global shortcuts** that work in any window, even in games. **Quick search** (Ctrl+Alt+S) finds a song and plays it.
 - 🖥️ **Multiple monitors:** you choose which one Whim lives on.
-- 🪶 **Lightweight.** When a game or a window covers the screen, the animations pause on their own.
-- 🔄 **Updates itself:** new versions install when you close Whim.
-
-<div align="center">
-<img src="docs/images/card.png" width="520" alt="The control card that opens from the record">
-</div>
+- 🍃 **Lightweight.** When a game or a window covers the screen, the animations pause on their own.
+- 🔄 **Updates itself.** Old versions stop working and ask you to install the latest one.
 
 ## Installation
 
@@ -128,16 +120,10 @@ Your keyboard's media keys (⏯ ⏭ ⏮) work too.
 ## Settings
 
 Settings open with a click on the Whim icon in the system tray, next to the clock. There you can adjust:
-- the neon: colours, waves, thickness and wave height;
-- lyrics sync;
-- starting with Windows;
+- the neon: gradient (rainbow, album colours or your own 1 to 4 colours), styles, animation (music sync, spinning, pulse, still), thickness, glow, and whether it shows only on the desktop;
+- the lyrics: font, size and sync;
+- the monitor Whim lives on, keeping the screen awake, starting with Windows, and updates;
 - the shortcuts.
-
-In the tray menu (right-click the icon) you can also pick the monitor, if you have more than one.
-
-<div align="center">
-<img src="docs/images/settings.png" width="420" alt="Whim's Settings">
-</div>
 
 ## FAQ
 
@@ -157,7 +143,7 @@ Adjust it in **Settings → Lyrics → Lyrics sync**. Lyrics come from LRCLIB, a
 </details>
 
 <details>
-<summary><b>I can't see the record or the backdrop</b></summary>
+<summary><b>I can't see the control bar or the backdrop</b></summary>
 
 They live on the desktop, under your windows. Press <kbd>Win</kbd> + <kbd>D</kbd> to see them. The backdrop only shows while music is playing.
 </details>

@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.7.0
+- **New logo:** Whim has a new W logo (app, installer, tray, this page).
+- **Controls bar on the desktop:** the record is gone. A bar right under the song has shuffle, previous, play/pause, next, like, volume, progress, add to a playlist, search, library and the queue. It looks see-through. Panels open above it.
+- **New settings window:** Mac-style look, frosted glass on Windows 11 (solid on Windows 10), switches, sliders and menus. Display picker, keep screen awake, check for updates and quit are there too.
+- **Custom neon:** gradient of 1 to 4 colours with colour wheels, brightness and a draggable bar for how much each colour takes; 10 ready-made styles; glow; animation: music sync, spinning, pulse or still.
+- **Neon only on the desktop (optional):** the neon fades out when an app covers the whole desktop and fades back in quickly.
+- **Lyrics:** 10 fonts and small, medium or large sizes.
+- **Quick search (Ctrl+Alt+S):** frosted glass look.
+- **Previous button like Spotify:** one press restarts the song; a second press within 3 seconds goes to the previous one.
+- **Queue:** the first song in *Up next* now plays when you click it, and the clicked song leaves the list at once instead of sliding to the top.
+- **Brown covers:** the neon follows the brown instead of a pale cyan.
+- **Updates are required:** older versions stop working and ask you to install this one. Whim 0.6.x updates itself, so most people won't notice.
+
 ## 0.6.11
 - **Add to queue from quick search (Ctrl+Alt+S):** each result has an add-to-queue button. It turns into a green check once added, and the bar stays open so you can add several songs.
 - **No more messages over the player card** (like "Playing: ..." or "Added to queue").
