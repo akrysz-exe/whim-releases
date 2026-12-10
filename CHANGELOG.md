@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.1
+- **Smoother lyrics:** short lines show whole at once, and words are timed by their length, so fast lines no longer flash by.
+- **Desktop bar:** follows the cover while it slides, and its see-through background keeps up with track changes.
+
 ## 0.7.0
 - **New logo:** Whim has a new W logo (app, installer, tray, this page).
 - **Controls bar on the desktop:** the record is gone. A bar right under the song has shuffle, previous, play/pause, next, like, volume, progress, add to a playlist, search, library and the queue. It looks see-through. Panels open above it.
