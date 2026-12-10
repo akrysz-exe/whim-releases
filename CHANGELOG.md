@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.3
+- **Open Spotify** button next to the queue, and the official Spotify logo under the song.
+- **Like** now uses Spotify's **+** button (a green check when the song is in your Liked Songs).
+- **Privacy:** new [privacy policy](PRIVACY.md), also in *Settings → About*. Signing out now deletes your Spotify data from this PC (login, saved lyrics, log).
+- Saved lyrics are kept for 7 days at most, and the diagnostics log no longer has song names.
+- Only the latest version can be downloaded; older versions ask you to update.
+
 ## 0.7.2
 - **Shuffle stays on** when you play something new.
 - **More of the same vibe:** with shuffle on, a song from search is followed by more from that artist and the artists they work with, shuffled, instead of its album.
@@ -38,7 +45,7 @@
 - **No more blue strip:** the flash that showed up while the card, the panels or a message opened is gone.
 - **Smoother panels:** the library switches between playlists and songs at once, and search results fade in together instead of one by one.
 - The play/pause icon now crossfades, and the buttons give a light press feedback.
-- **Reduce animations:** new switch in *Settings â†’ General*. Whim now animates even when Windows' animation effects are off; use this switch if you want less movement.
+- **Reduce animations:** new switch in *Settings → General*. Whim now animates even when Windows' animation effects are off; use this switch if you want less movement.
 ## 0.6.7
 - **Terms of use in the installer:** new installs now show the terms (English and Portuguese) and need you to tick *I accept the terms* before installing. They explain that Whim is unofficial and that using it, especially with a Free account, can get your Spotify account limited or banned. Updates skip this page.
 
@@ -67,17 +74,17 @@
 ## 0.6.1
 - Internal improvements to the auto-updater.
 
-## 0.6.0 â€” automatic updates
+## 0.6.0 — automatic updates
 - Whim now updates itself. It checks for new versions on start and every 4 hours, downloads them in the background and installs them when you close it. You can also update right away from the tray menu.
 
 ## Before 0.6
 - **Neon in the album's true colours.** Skin, hair and wood tones no longer turn orange. Black-and-white covers give a silver neon.
 - **Reliable shortcuts.** One press is always one action, even on keyboards that "bounce". The app no longer freezes for half a second when the music resumes.
-- **Volume shortcuts:** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>â†‘</kbd> / <kbd>â†“</kbd>.
+- **Volume shortcuts:** <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd>.
 - **A big record, fixed in the corner** of the desktop, with a card that slides smoothly out of it.
 - **Monitor choice** in the tray menu for anyone with more than one, including portrait monitors.
 - **Adjustable neon wave height.**
-- **Playlists:** clicking a playlist opens its songs; â–¶ plays all of it.
+- **Playlists:** clicking a playlist opens its songs; ▶ plays all of it.
 - **Lyrics always in sync,** at 100 fps.
 - **Much lighter:** animations pause when a game or a window covers the screen, and the backdrop and neon use far less CPU and memory.
 - **A new minimal look** for the record and Settings. Your Spotify profile picture shows on the account.

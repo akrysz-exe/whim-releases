@@ -24,16 +24,18 @@ Whim turns your desktop into a music screen. While Spotify plays, the album art 
 - 🎵 **Plays inside the app.** You don't need Spotify open.
 - 🖼️ **Album art and synced lyrics**, word by word, over your wallpaper (works with Wallpaper Engine). Pick one of **10 fonts** and **small, medium or large** text. After 5 minutes paused, your wallpaper comes back.
 - 🌈 **A neon you design:** rainbow, the album's colours, or **your own gradient of 1 to 4 colours** with colour wheels, brightness and how much of the border each colour takes. 10 ready-made styles, glow, thickness, and waves that react to the sound. It can show over every app, or **only on the desktop**.
-- 🎛️ **A control bar on the desktop**, under the song and see-through: shuffle, previous, play/pause, next, like, volume, progress, add to a playlist, search, your library and the "Up next" queue (reorder it by dragging).
+- 🎛️ **A control bar on the desktop**, under the song and see-through: shuffle, previous, play/pause, next, add to Liked Songs, volume, progress, add to a playlist, search, your library, the "Up next" queue (reorder it by dragging) and **Open Spotify**.
+- 📻 **Search, then keep going:** with shuffle on, a song from search is followed by more from that artist and the artists they work with.
 - 🪟 **Settings in frosted glass** (Windows 11), with the look of a Mac menu: display picker, keep screen awake, updates.
 - ⌨️ **Global shortcuts** that work in any window, even in games. **Quick search** (Ctrl+Alt+S) finds a song and plays it.
 - 🖥️ **Multiple monitors:** you choose which one Whim lives on.
 - 🍃 **Lightweight.** When a game or a window covers the screen, the animations pause on their own.
 - 🔄 **Updates itself.** Old versions stop working and ask you to install the latest one.
+- 🔒 **Private.** Your data stays on your PC, and signing out deletes it. See the [privacy policy](PRIVACY.md).
 
 ## Installation
 
-1. Download **`Whim-Setup-x.y.z.exe`** from the [latest release](https://github.com/akrysz-exe/whim-releases/releases/latest).
+1. Download **`Whim-Setup-x.y.z.exe`** from the [latest release](https://github.com/akrysz-exe/whim-releases/releases/latest). Only the latest version is available.
 2. Open it. Installation is automatic, needs no administrator rights and creates a **Whim** shortcut on your desktop.
 3. Whim opens by itself and walks you through connecting your Spotify account.
 
@@ -113,8 +115,9 @@ Your keyboard's media keys (⏯ ⏭ ⏮) work too.
 Settings open with a click on the Whim icon in the system tray, next to the clock. There you can adjust:
 - the neon: gradient (rainbow, album colours or your own 1 to 4 colours), styles, animation (music sync, spinning, pulse, still), thickness, glow, and whether it shows only on the desktop;
 - the lyrics: font, size and sync;
-- the monitor Whim lives on, keeping the screen awake, starting with Windows, and updates;
-- the shortcuts.
+- the monitor Whim lives on, keeping the screen awake, starting with Windows, reducing animations, and updates;
+- the shortcuts;
+- your Spotify account (sign out) and the privacy policy.
 
 <div align="center">
 <img src="docs/images/settings.png" width="460" alt="Whim settings: neon, styles and display">
@@ -128,7 +131,10 @@ Settings open with a click on the Whim icon in the system tray, next to the cloc
 - You log in in your own browser, on Spotify's official page. Whim never sees your password.
 - The authorization is stored only on your PC, encrypted by Windows.
 - Whim doesn't collect or send data anywhere. It only talks to Spotify, to [LRCLIB](https://lrclib.net) (lyrics) and to this repository (updates).
+- Lyrics are saved on your PC for 7 days at most, and the diagnostics log has no song names.
+- Signing out (Settings → Spotify account) deletes your Spotify data from this PC.
 - To draw the waves, it reads the spectrum of your system's sound. Nothing is recorded.
+- Details in the [privacy policy](PRIVACY.md).
 </details>
 
 <details>
