@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.7.2
+- **Shuffle stays on** when you play something new.
+- **More of the same vibe:** with shuffle on, a song from search is followed by more from that artist and the artists they work with, shuffled, instead of its album.
+
 ## 0.7.1
 - **Smoother lyrics:** short lines show whole at once, and words are timed by their length, so fast lines no longer flash by.
 - **Desktop bar:** follows the cover while it slides, and its see-through background keeps up with track changes.
