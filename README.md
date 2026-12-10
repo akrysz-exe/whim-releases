@@ -13,6 +13,8 @@ Album art, synced lyrics and a neon glow for Spotify, on Windows.
 
 ### [⬇️ Download Whim](https://github.com/akrysz-exe/whim-releases/releases/latest)
 
+<img src="docs/images/hero.jpg" alt="Whim playing: album art, synced lyrics, the control bar and the neon around the screen">
+
 </div>
 
 ## What it is
@@ -124,6 +126,10 @@ Settings open with a click on the Whim icon in the system tray, next to the cloc
 - the lyrics: font, size and sync;
 - the monitor Whim lives on, keeping the screen awake, starting with Windows, and updates;
 - the shortcuts.
+
+<div align="center">
+<img src="docs/images/settings.png" width="460" alt="Whim settings: neon, styles and display">
+</div>
 
 ## FAQ
 
