@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.4
+- **No more jumping on track change:** the cover and the controls bar stay in place when you skip songs. Whim waits for the next song's lyrics (and fetches them in advance), and only moves the cover to the center when a song has no lyrics.
+- Long artist lists stay on one line next to the lyrics.
+- The volume button says **Mute** / **Unmute**.
+
 ## 0.7.3
 - **Open Spotify** button next to the queue, and the official Spotify logo under the song.
 - **Like** now uses Spotify's **+** button (a green check when the song is in your Liked Songs).
