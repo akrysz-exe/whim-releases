@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.8.0
+- **Animated lyrics styles:** pick one in *Settings → Lyrics → Style*. **Classic** (the current look) stays the default.
+  - **Cinematic:** letters come into focus, like a film title.
+  - **Kinetic:** words snap in from every side and pulse to the beat.
+  - **Particles:** the line is a cloud of dots that morphs into the next line.
+  - **Wave:** a wave keeps rolling through the line.
+  - **Letter Rain:** letters fall into place and bounce.
+  - **Floating Words:** words float at different depths.
+  - **3D Cube:** the line turns like the face of a cube.
+  - **Glitch:** colour-split cuts, and a small glitch now and then.
+  - **Disintegration:** the line turns to dust and the next one forms from it.
+- The styles run on the graphics card and pause when the music stops or an app covers the desktop. With *Reduce animations* on, lyrics keep the Classic look.
+
 ## 0.7.4
 - **No more jumping on track change:** the cover and the controls bar stay in place when you skip songs. Whim waits for the next song's lyrics (and fetches them in advance), and only moves the cover to the center when a song has no lyrics.
 - Long artist lists stay on one line next to the lyrics.

@@ -22,7 +22,7 @@ Album art, synced lyrics and a neon glow for Spotify, on Windows.
 Whim turns your desktop into a music screen. While Spotify plays, the album art and lyrics appear over your wallpaper, a neon line traces the edge of the screen, and a control bar sits right under the song, so you never have to open a menu.
 
 - 🎵 **Plays inside the app.** You don't need Spotify open.
-- 🖼️ **Album art and synced lyrics**, word by word, over your wallpaper (works with Wallpaper Engine). Pick one of **10 fonts** and **small, medium or large** text. After 5 minutes paused, your wallpaper comes back.
+- 🖼️ **Album art and synced lyrics**, word by word, over your wallpaper (works with Wallpaper Engine). Pick one of **10 fonts**, **small, medium or large** text, and one of **10 lyrics styles** (Classic, Cinematic, Kinetic, Particles, Wave, Letter Rain, Floating Words, 3D Cube, Glitch, Disintegration). After 5 minutes paused, your wallpaper comes back.
 - 🌈 **A neon you design:** rainbow, the album's colours, or **your own gradient of 1 to 4 colours** with colour wheels, brightness and how much of the border each colour takes. 10 ready-made styles, glow, thickness, and waves that react to the sound. It can show over every app, or **only on the desktop**.
 - 🎛️ **A control bar on the desktop**, under the song and see-through: shuffle, previous, play/pause, next, add to Liked Songs, volume, progress, add to a playlist, search, your library, the "Up next" queue (reorder it by dragging) and **Open Spotify**.
 - 📻 **Search, then keep going:** with shuffle on, a song from search is followed by more from that artist and the artists they work with.
