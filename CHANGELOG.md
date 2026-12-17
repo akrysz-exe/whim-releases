@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.1
+- **Panels look right:** the queue, search and library panels now show the song's background behind them, not your Windows wallpaper.
+- **Cleaner controls:** previous and next are just the icon, without the circle.
+
 ## 0.8.0
 - **Animated lyrics styles:** pick one in *Settings → Lyrics → Style*. **Classic** (the current look) stays the default.
   - **Cinematic:** letters come into focus, like a film title.
